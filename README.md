@@ -1,5 +1,5 @@
 <h1>Hi 👋, I'm GowriSankaran G</h1>
-  
+
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=25&duration=3500&pause=1000&color=00C4FF&center=true&vCenter=true&width=700&lines=JAVA+DEVELOPER;BACKEND+DEVELOPER;SQL+DEVELOPER;PROMPT+ENGINEERING;FRONTEND+(HTML+AND+CSS);TEAM+LEADER;MANAGEMENT" />
 </div>
 
